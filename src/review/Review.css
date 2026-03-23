@@ -1,0 +1,158 @@
+.author-dashboard-container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 8px #0001;
+  padding: 32px 32px 24px 32px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.profile-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  margin-right: 20px;
+  background: #eee;
+}
+
+.profile-role {
+  color: #888;
+  font-size: 1rem;
+  margin-top: 4px;
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 1.5px solid #eee;
+  margin-bottom: 16px;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  outline: none;
+  font-size: 1.08rem;
+  padding: 14px 28px 11px 28px;
+  cursor: pointer;
+  color: #333;
+  border-bottom: 2.5px solid transparent;
+  transition: border-bottom 0.18s;
+}
+
+.tab-btn.active {
+  border-bottom: 2.5px solid #118bee;
+  color: #118bee;
+  font-weight: 500;
+}
+
+.tab-content {
+  min-height: 340px;
+}
+
+.article-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: #fafbfc;
+  border-radius: 9px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 4px #00000009;
+}
+
+.article-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #eee;
+  margin-top: 2px;
+}
+
+.article-main {
+  flex: 1;
+}
+
+.article-title {
+  font-size: 1.13rem;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.article-meta {
+  color: #666;
+  font-size: 0.97rem;
+}
+
+.article-category {
+  background: #e8f0fe;
+  color: #1976d2;
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 0.93rem;
+  margin-left: 4px;
+}
+
+.article-status {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  min-width: 110px;
+}
+
+.status-pill {
+  padding: 4px 14px;
+  border-radius: 12px;
+  font-size: 0.98rem;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.view-details-btn {
+  background: #f5f5f5;
+  border: 1px solid #ddd;
+  color: #1976d2;
+  border-radius: 5px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 0.98rem;
+  transition: background 0.18s;
+}
+.view-details-btn:hover {
+  background: #e3f1ff;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+  gap: 6px;
+}
+
+.page-btn {
+  border: 1px solid #ccc;
+  background: #fafbfc;
+  color: #333;
+  padding: 6px 13px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1.03rem;
+  transition: background 0.16s;
+}
+.page-btn.active, .page-btn:hover {
+  background: #118bee;
+  color: #fff;
+  border-color: #118bee;
+}
+.page-btn:disabled {
+  background: #f2f2f2;
+  color: #aaa;
+  border-color: #eee;
+  cursor: default;
+}
